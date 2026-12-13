@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>блоки</title>
+    <Style>
+        body{
+            background-color: aqua;
+        }
+        p{
+            font-size: 50px;
+            background-color: aquamarine;
+            color: blue;
+            display: block;
+        }
+        span{
+            color: rgb(15, 0, 112);
+            display: inline;
+            font-style: italic;
+        }
+        ul{
+            list-style: none;
+        }
+        li{
+            display: inline-block;
+            color: blueviolet;
+            border: 10px rgb(69, 69, 69) dashed;
+        }
+        li:hover{
+            color: blue;
+            background-color: yellow;
+            border: 10px rgb(69, 69, 69) double;
+        }
+        #First{
+            background: linear-gradient(red, darkred);
+            height: 400px;
+            width: 400px;
+            font-size: 36px;
+            color: rgb(0, 0, 61);
+            display: flex;
+            justify-items: center;
+            align-items: center;
+            border-width: 30px;
+            border-style: dashed ridge groove groove;
+            border-color: rgb(255, 255, 255);
+            border-radius: 5%;
+            margin-bottom: 40px;
+        }
+        #second{
+            width: 500px;
+            height: 800px;
+            background-color: rgb(113, 255, 255);
+            padding: 50px;
+            border-width: 25px;
+            border-style: solid double;
+            border-color: rgb(35, 81, 66) rgb(0, 96, 96);
+        }
+        #p1,#p2{
+            width: 600px;
+            height: 200px;
+            background-color: blue;
+            margin: 50px;
+            border-style: solid dashed;
+            border-width: 10px;
+            box-shadow: 15px 15px 30px;
+        }
+        #p1{
+            background-color: rgb(108, 108, 255);
+        }
+    </Style>
+</head>
+<body>
+    <p>ми <span>вивчаємо</span> роботу з блоками</p>
+    <p>ми вивчаємо <span>роботу</span> з блоками</p>
+    <ul>
+        <li>Example</li>
+        <li>Example</li>
+        <li>Example</li>
+    </ul>
+    <div id="First">Привіт, Я - перший блок!</div>
+    <div id="second">
+        <div id="p1"></div>
+        <div id="p2"></div>
+    </div>
+</body>
+</html>
